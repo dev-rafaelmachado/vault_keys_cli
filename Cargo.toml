@@ -1,0 +1,18 @@
+[package]
+name = "vault_keys_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aes-gcm = "0.10.3"
+base64 = "0.22.1"
+chrono = { version = "0.4.31", features = ["serde"] }
+clap = { version = "4.5.54", features = ["derive"] }
+dirs = "6.0.0"
+itertools = "0.14.0"
+pbkdf2 = "0.12.2"
+rand_core = { version = "0.9", features = ["os_rng"] }
+serde = { version = "1.0.188", features = ["derive"] }
+serde_json = "1.0.149"
+sha2 = "0.10.9"
+rpassword = "7"
