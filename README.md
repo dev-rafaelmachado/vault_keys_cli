@@ -91,13 +91,13 @@ All secrets are automatically re-encrypted with the new password.
 
 ## Security
 
-| Layer | Algorithm | Details |
-|---|---|---|
+| Layer          | Algorithm          | Details                           |
+| -------------- | ------------------ | --------------------------------- |
 | Key derivation | PBKDF2-HMAC-SHA256 | 600,000 iterations per OWASP 2024 |
-| Encryption | AES-256-GCM | Authenticated encryption |
-| Salt | Random 16 bytes | Unique per secret |
-| Nonce | Random 12 bytes | Unique per encryption operation |
-| Storage | JSON (encrypted) | `~/.vault/vault.json` |
+| Encryption     | AES-256-GCM        | Authenticated encryption          |
+| Salt           | Random 16 bytes    | Unique per secret                 |
+| Nonce          | Random 12 bytes    | Unique per encryption operation   |
+| Storage        | JSON (encrypted)   | `~/.vault/vault.json`             |
 
 The vault file is encrypted as a whole, and each secret's content is individually encrypted. Even if someone extracts the JSON, they cannot read any secret without the master password.
 
